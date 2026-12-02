@@ -1,0 +1,35 @@
+User-agent: GPTBot
+Disallow: /korean-story-world/
+
+User-agent: ChatGPT-User
+Disallow: /korean-story-world/
+
+User-agent: OAI-SearchBot
+Disallow: /korean-story-world/
+
+User-agent: ClaudeBot
+Disallow: /korean-story-world/
+
+User-agent: Claude-User
+Disallow: /korean-story-world/
+
+User-agent: Claude-SearchBot
+Disallow: /korean-story-world/
+
+User-agent: anthropic-ai
+Disallow: /korean-story-world/
+
+User-agent: Google-Extended
+Disallow: /korean-story-world/
+
+User-agent: CCBot
+Disallow: /korean-story-world/
+
+User-agent: PerplexityBot
+Disallow: /korean-story-world/
+
+User-agent: Bytespider
+Disallow: /korean-story-world/
+
+User-agent: *
+Disallow: /korean-story-world/
